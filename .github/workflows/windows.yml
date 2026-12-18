@@ -1,0 +1,11 @@
+name: Windows Environment
+on: [push, workflow_dispatch]
+jobs:
+  run-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show Windows Info
+        run: |
+          systeminfo
+          echo "Windows is running!"
